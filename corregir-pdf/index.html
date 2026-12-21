@@ -105,6 +105,14 @@
             "@type": "Answer",
             "text": "El PDF se sube a nuestro servidor en España y el texto extraído se envía a Groq (EE. UU.) para la corrección. El archivo se borra de nuestro servidor en un máximo de 10 minutos."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si mi documento tiene más de 3.500 palabras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo se corrigen las primeras ~3.500 palabras (14.000 caracteres). Para documentos más largos, divídelo con Dividir PDF y corrige cada parte por separado."
+          }
         }
       ]
     },
@@ -576,13 +584,17 @@
     </ul>
     <!-- TODO(contenido): añadir un ejemplo real de corrección (antes/después) y la diferencia práctica entre los dos niveles. -->
 
-    <h2>Preguntas frecuentes sobre Corregir PDF</h2>
+    <h2>Cómo revisar el resultado antes de usarlo</h2>
+      <p>El PDF que descargas incluye primero tus páginas originales y después el texto corregido en limpio. Aprovéchalo: compara ambos y presta atención a nombres propios, cifras, fechas y términos técnicos, que es donde una corrección automática puede cambiar algo que no era un error.</p>
+      <p>Si el documento es legal, médico o técnico, trata el resultado como un borrador revisado, no como versión final: la última lectura debe ser tuya. Para textos largos, corrige por partes: la herramienta procesa las primeras ~3.500 palabras, así que divide el documento con <a href="/dividir-pdf/">Dividir PDF</a> y corrige cada parte por separado.</p>
+      <h2>Preguntas frecuentes sobre Corregir PDF</h2>
     <div class="faq">
       <div class="faq-item"><h3>¿En qué idiomas funciona?</h3><p>Español, inglés, francés y alemán. El idioma se elige en el desplegable antes de corregir; no se detecta automáticamente.</p></div>
       <div class="faq-item"><h3>¿Se mantiene el formato del documento?</h3><p>No. El texto corregido se entrega en texto plano, en páginas nuevas añadidas detrás de las originales.</p></div>
       <div class="faq-item"><h3>¿Puedo aceptar o rechazar cada corrección?</h3><p>No. La herramienta devuelve el texto ya corregido. Para ver qué ha cambiado, compáralo con las páginas originales que incluye el mismo PDF.</p></div>
       <div class="faq-item"><h3>¿Funciona con PDFs escaneados?</h3><p>No directamente. Aplica antes <a href="/ocr-a-pdf/">OCR a PDF</a> para obtener el texto y corrige el resultado.</p></div>
       <div class="faq-item"><h3>¿A dónde se envía mi documento?</h3><p>El PDF se sube a nuestro servidor en España y el texto extraído se envía a Groq (EE. UU.) para la corrección. El archivo se borra de nuestro servidor en un máximo de 10 minutos.</p></div>
+          <div class="faq-item"><h3>¿Qué pasa si mi documento tiene más de 3.500 palabras?</h3><p>Solo se corrigen las primeras ~3.500 palabras (14.000 caracteres). Para documentos más largos, divídelo con Dividir PDF y corrige cada parte por separado.</p></div>
     </div>
 
     <h2>Otras herramientas PDF</h2>

@@ -163,6 +163,22 @@
             "@type": "Answer",
             "text": "No. La extracción se hace en tu navegador y el archivo no sale de tu dispositivo."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo extraer el texto de una sola página?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La herramienta extrae el texto de todas las páginas y lo muestra separado por páginas en un cuadro editable. Copia de ahí solo la página o el fragmento que necesites, o recorta el resto antes de descargar el .txt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo escuchar el texto en vez de leerlo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Con PDF a Audio puedes oír el documento en voz alta en tu navegador, sin subirlo a ningún servidor, o descargar el texto en MP3."
+          }
         }
       ]
     },
@@ -386,12 +402,21 @@
     </ul>
     <!-- TODO(contenido): comprobar el comportamiento con PDF que piden contraseña para abrirse y con PDF con restricción de copia, y documentarlo. -->
 
-    <h2>Preguntas frecuentes sobre PDF a Texto</h2>
+    <h2>Errores comunes al extraer texto de un PDF</h2>
+      <ul>
+        <li><strong>«No se encontró texto en este PDF».</strong> El archivo es un escaneo o una foto de páginas: no hay capa de texto que leer. Pásalo antes por <a href="/ocr-a-pdf/">OCR a PDF</a> y repite la extracción sobre el resultado.</li>
+        <li><strong>El texto sale desordenado.</strong> En documentos a varias columnas, con cuadros de texto o tablas, pdf.js lee la capa de texto en el orden en que está guardada, que puede no coincidir con el orden de lectura. El cuadro de resultado es editable: reordena ahí lo que necesites.</li>
+        <li><strong>Se cuelan encabezados y pies repetidos.</strong> La extracción incluye todo el texto de la página, también cabeceras, pies y números de página. Borra esas líneas en el cuadro antes de copiar o descargar el .txt.</li>
+        <li><strong>Esperar que conserve el diseño.</strong> El .txt es texto plano: no guarda negritas, columnas ni tablas. Si necesitas el formato, usa <a href="/pdf-a-word/">PDF a Word</a>.</li>
+      </ul>
+      <h2>Preguntas frecuentes sobre PDF a Texto</h2>
     <div class="faq">
       <div class="faq-item"><h3>¿Se mantiene el formato del texto?</h3><p>Se conservan los saltos entre bloques y páginas, pero no negritas, tamaños, columnas ni tablas: el formato .txt no admite estilos.</p></div>
       <div class="faq-item"><h3>¿Funciona con PDFs escaneados?</h3><p>No directamente. Un escaneo es una imagen sin texto digital; pásalo antes por OCR a PDF.</p></div>
       <div class="faq-item"><h3>¿Se extraen encabezados, pies de página y notas?</h3><p>Sí, todo el texto que tenga la capa de texto de la página, aunque el orden puede variar en diseños complejos.</p></div>
       <div class="faq-item"><h3>¿Mi archivo se sube a algún servidor?</h3><p>No. La extracción se hace en tu navegador y el archivo no sale de tu dispositivo.</p></div>
+          <div class="faq-item"><h3>¿Puedo extraer el texto de una sola página?</h3><p>La herramienta extrae el texto de todas las páginas y lo muestra separado por páginas en un cuadro editable. Copia de ahí solo la página o el fragmento que necesites, o recorta el resto antes de descargar el .txt.</p></div>
+          <div class="faq-item"><h3>¿Puedo escuchar el texto en vez de leerlo?</h3><p>Sí. Con PDF a Audio puedes oír el documento en voz alta en tu navegador, sin subirlo a ningún servidor, o descargar el texto en MP3.</p></div>
     </div>
 
     <h2>Otras herramientas PDF</h2>
@@ -402,7 +427,6 @@
       <a href="/resumir-pdf/">Resumir PDF</a>
       <a href="/pdf-a-audio/">PDF a audio</a>
       <a href="/texto-a-pdf/">Texto a PDF</a>
-      <a href="/pdf-a-audio/">PDF a Audio</a>
     </div>
   </section>
 </main>

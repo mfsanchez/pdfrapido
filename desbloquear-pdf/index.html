@@ -217,6 +217,22 @@
             "@type": "Answer",
             "text": "Se procesan en nuestro servidor en la UE (Países Bajos) solo para esta operación y se eliminan en un máximo de 10 minutos."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tamaño máximo admite la herramienta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puedes subir PDFs de hasta 50 MB. Si tu archivo pesa más, comprímelo antes con Comprimir PDF y vuelve a intentarlo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo volver a proteger el PDF después?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Una vez descargada la copia sin cifrado, puedes ponerle una contraseña nueva con Proteger PDF, con cifrado AES-256."
+          }
         }
       ]
     },
@@ -383,12 +399,24 @@
       <li>Úsala solo con documentos tuyos o para los que tengas autorización. Quitar la protección de documentos ajenos puede vulnerar derechos de terceros.</li>
     </ul>
 
-    <h2>Preguntas frecuentes sobre Desbloquear PDF</h2>
+    <h2>Contraseña de apertura y restricciones: no es lo mismo</h2>
+      <p>Un PDF puede estar protegido de dos maneras distintas, y conviene distinguirlas antes de empezar. La <strong>contraseña de apertura</strong> cifra el documento entero: sin escribirla, el PDF no se abre. Las <strong>restricciones de permisos</strong>, en cambio, dejan abrir y leer el archivo, pero bloquean acciones concretas como imprimir, copiar texto o editar.</p>
+      <p>Esta herramienta trabaja con qpdf en nuestro servidor en la UE (Países Bajos) y genera una copia sin cifrado ni restricciones, con el mismo contenido. Si el PDF pide contraseña para abrirse, tienes que escribirla: si la contraseña no es correcta, la operación falla y no se genera ningún archivo. Si el PDF se abre sin contraseña y solo tiene restricciones, deja el campo vacío. El límite de subida es de 50 MB y tanto el archivo como la contraseña se eliminan en un máximo de 10 minutos.</p>
+      <h2>Errores frecuentes al desbloquear un PDF</h2>
+      <ul>
+        <li><strong>«La contraseña no es correcta».</strong> Revisa mayúsculas, espacios al principio o al final al copiarla y que sea la contraseña de apertura, no otra distinta.</li>
+        <li><strong>Esperar que recupere una contraseña olvidada.</strong> La herramienta descifra con la contraseña que escribes; no la adivina ni la recupera.</li>
+        <li><strong>Intentar desbloquear un PDF dañado.</strong> Si el archivo no se abre en ningún lector, repáralo antes con <a href="/reparar-pdf/">Reparar PDF</a> y vuelve a intentarlo.</li>
+        <li><strong>Desbloquear y seguir sin poder editar.</strong> Quitar el cifrado no convierte el PDF en editable: para cambiar el contenido usa <a href="/pdf-a-word/">PDF a Word</a> u otra herramienta de edición.</li>
+      </ul>
+      <h2>Preguntas frecuentes sobre Desbloquear PDF</h2>
     <div class="faq">
       <div class="faq-item"><h3>¿Puedo desbloquear un PDF sin conocer la contraseña?</h3><p>Depende del tipo de protección. Si el PDF se abre sin contraseña y solo tiene restricciones (imprimir, copiar, editar), normalmente puedes quitarlas dejando el campo vacío. Si pide contraseña para abrirse, necesitas conocerla: la herramienta no descifra contraseñas.</p></div>
       <div class="faq-item"><h3>¿Es legal desbloquear un PDF?</h3><p>Sí, si eres el propietario del documento o tienes autorización de quien lo protegió. No lo es desbloquear documentos ajenos para eludir sus restricciones.</p></div>
       <div class="faq-item"><h3>¿El contenido cambia al desbloquearlo?</h3><p>No. Solo se elimina el cifrado; el texto, las imágenes y el formato quedan igual.</p></div>
       <div class="faq-item"><h3>¿Qué pasa con mi archivo y mi contraseña?</h3><p>Se procesan en nuestro servidor en la UE (Países Bajos) solo para esta operación y se eliminan en un máximo de 10 minutos.</p></div>
+          <div class="faq-item"><h3>¿Qué tamaño máximo admite la herramienta?</h3><p>Puedes subir PDFs de hasta 50 MB. Si tu archivo pesa más, comprímelo antes con Comprimir PDF y vuelve a intentarlo.</p></div>
+          <div class="faq-item"><h3>¿Puedo volver a proteger el PDF después?</h3><p>Sí. Una vez descargada la copia sin cifrado, puedes ponerle una contraseña nueva con Proteger PDF, con cifrado AES-256.</p></div>
     </div>
 
     <h2>Otras herramientas PDF</h2>

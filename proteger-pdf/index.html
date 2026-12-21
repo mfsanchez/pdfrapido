@@ -185,6 +185,14 @@
             "@type": "Answer",
             "text": "Se procesan en nuestro servidor en la UE (Países Bajos) solo para cifrar el PDF y se eliminan en un máximo de 10 minutos."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo quitar la contraseña después?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, si la conoces: con Desbloquear PDF obtienes una copia sin cifrado ni restricciones, con el mismo contenido. Sin la contraseña de apertura no se puede abrir ni desbloquear."
+          }
         }
       ]
     },
@@ -427,13 +435,17 @@
       <li>La protección depende de la contraseña: una clave corta o de diccionario se puede adivinar.</li>
     </ul>
 
-    <h2>Preguntas frecuentes sobre proteger PDF</h2>
+    <h2>Cómo elegir una contraseña que proteja de verdad</h2>
+      <p>El cifrado AES-256 es fuerte, pero la protección real depende de la contraseña que elijas: una clave corta o de diccionario se puede adivinar por fuerza bruta. Usa <strong>12 caracteres o más</strong>, mejor una frase que recuerdes que una palabra suelta, y no reutilices la contraseña de otro servicio.</p>
+      <p>Guarda la contraseña en un gestor de contraseñas antes de borrar el PDF original: no hay recuperación posible. Y si envías el PDF protegido por correo, comunica la contraseña por otro canal (una llamada o un mensaje), nunca en el mismo correo que el archivo.</p>
+      <h2>Preguntas frecuentes sobre proteger PDF</h2>
     <div class="faq">
       <div class="faq-item"><h3>¿Qué cifrado se aplica?</h3><p>AES de 256 bits, mediante qpdf.</p></div>
       <div class="faq-item"><h3>¿Puedo permitir que lo lean pero no lo impriman?</h3><p>No. La herramienta pone una única contraseña para abrir el documento; no configura permisos de impresión, copia o edición.</p></div>
       <div class="faq-item"><h3>¿Se modifica el contenido del PDF?</h3><p>No. Solo se añade el cifrado; texto, imágenes y formato quedan igual.</p></div>
       <div class="faq-item"><h3>¿Qué ocurre si olvido la contraseña?</h3><p>No hay forma de recuperarla desde PDFRápido. Guárdala en un lugar seguro antes de borrar el original.</p></div>
       <div class="faq-item"><h3>¿Guardáis el PDF o la contraseña que elijo?</h3><p>Se procesan en nuestro servidor en la UE (Países Bajos) solo para cifrar el PDF y se eliminan en un máximo de 10 minutos.</p></div>
+          <div class="faq-item"><h3>¿Puedo quitar la contraseña después?</h3><p>Sí, si la conoces: con Desbloquear PDF obtienes una copia sin cifrado ni restricciones, con el mismo contenido. Sin la contraseña de apertura no se puede abrir ni desbloquear.</p></div>
     </div>
 
     <h2>Otras herramientas PDF</h2>
